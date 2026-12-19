@@ -1,47 +1,51 @@
 # Intelligent truck dispatching at Diantai
 
-**Quick check** — Run `python -B reproduce.py` in the extracted directory to replay the archived experiments, verify parameter selection, and regenerate the computational tables and time profiles. See the English instructions below.
+**Quick check** — Run `python -B reproduce.py` in the extracted directory to replay the archived experiments, verify parameter selection, and regenerate the computational tables and time profiles.
 
-## 中文使用说明
+## Replication guide
 
-### 1. 先查看已有结果
+### 1. Review the archived results
 
-解压后进入 `Diantai-code` 文件夹。建议使用 64 位 Python 3.11，论文实验使用 Python 3.11.5。新环境中先安装依赖。
+Extract the archive and run the commands from the `Diantai-code` directory. We recommend 64-bit Python 3.11. The experiments reported in the paper used Python 3.11.5. In a new environment, install the dependencies before running the replication script:
 
 ```sh
 python -m pip install -r requirements.txt
 python -B reproduce.py
 ```
 
-Windows 也可以在安装好依赖后双击 **Verify-results.bat**。此入口读取归档结果，在本地重算利润和排名，生成 `reproduced/`。它不会启动长时间搜索，也不需要 Gurobi 许可证。
+On Windows, you can also double-click **Verify-results.bat** after installing the dependencies. Both options read the archived results, recompute profits and rankings locally, and write the results to `reproduced/`. Neither starts a new search or requires a Gurobi license.
 
-只想看筛选结果时，打开包内 `tuning/table.csv` 查看三种算法各组合的平均名次，打开 `tuning/trials.csv` 查看 120 次调参的逐次结果。原始调参记录在 `tuning/trials/`，正式实验记录在 `archive/`。
+To inspect the tuning results without running any scripts, open `tuning/table.csv` for the average rank of each parameter setting for all three algorithms, or `tuning/trials.csv` for the individual results of all 120 trials. The raw tuning records are in `tuning/trials/`, and the evaluation records are in `archive/`.
 
-| 修订稿位置 | 对应程序 | 复核后在 reproduced 下查看 |
+| Location in the revised manuscript | Implementation | Files to inspect in `reproduced/` after verification |
 | --- | --- | --- |
-| 第 7 页和附录 A，第 17–25 页 | dispatch/compact.py 实现完整紧凑模型，dispatch/timed_compact.py 处理限时回调，validate.py 独立重建路径与服务时刻 | validation/endpoints.csv、validation/stops.csv |
-| 附录 B，第 26–29 页 | dispatch/ce_apso.py、dispatch/ce_moves.py、dispatch/core.py、dispatch/warmstart.py | search_runs.csv、validation/examples.csv |
-| 附录 C，第 30–32 页 | dispatch/legacy.py 生成算例，dispatch/heuristics.py 实现 Manual-EDD，dispatch/alns.py 实现两种 ALNS | table_C2.csv、table_C3.csv |
-| 附录 C，第 33–34 页 | dispatch/design.py 构造候选参数，tune.py 执行筛选与参数冻结 | table_C4.csv、tuning/candidates.csv、tuning/trials.csv、tuning/ranking.csv、tuning/table.csv、tuning/parameters.json |
-| 正文第 9–12 页和附录 D，第 35–39 页 | run.py、dispatch/jobs.py、dispatch/timing.py 执行实验及记录时间点，report.py 生成结果 | table_D1.csv 至 table_D4.csv、figure_D1.csv、figure_D1.svg、comparisons.csv、decomposition.csv、paired.csv、summary.json |
-| 正文的算法行为与单车案例 | reproduce.py 汇总初代、修复及算子记录，validate.py 重算案例 | search_summary.csv、validation/examples.csv、validation/differences.csv |
+| Main text, p. 7, and Appendix A, pp. 17–25 | `dispatch/compact.py` implements the full compact model, `dispatch/timed_compact.py` handles callbacks for time-limited solves, and `validate.py` independently reconstructs routes and service times. | `validation/endpoints.csv`, `validation/stops.csv` |
+| Appendix B, pp. 26–29 | `dispatch/ce_apso.py`, `dispatch/ce_moves.py`, `dispatch/core.py`, `dispatch/warmstart.py` | `search_runs.csv`, `validation/examples.csv` |
+| Appendix C, pp. 30–32 | `dispatch/legacy.py` generates instances, `dispatch/heuristics.py` implements Manual-EDD, and `dispatch/alns.py` implements both ALNS variants. | `table_C2.csv`, `table_C3.csv` |
+| Appendix C, pp. 33–34 | `dispatch/design.py` defines the candidate settings, and `tune.py` evaluates them and saves the selected settings for the evaluation runs. | `table_C4.csv`, `tuning/candidates.csv`, `tuning/trials.csv`, `tuning/ranking.csv`, `tuning/table.csv`, `tuning/parameters.json` |
+| Main text, pp. 9–12, and Appendix D, pp. 35–39 | `run.py`, `dispatch/jobs.py`, and `dispatch/timing.py` run the experiments and record results at each checkpoint. `report.py` generates the reports. | `table_D1.csv` through `table_D4.csv`, `figure_D1.csv`, `figure_D1.svg`, `comparisons.csv`, `decomposition.csv`, `paired.csv`, `summary.json` |
+| Algorithm behavior and single-truck examples in the main text | `reproduce.py` summarizes the initial population, repairs, and operator usage. `validate.py` recomputes the examples. | `search_summary.csv`, `validation/examples.csv`, `validation/differences.csv` |
 
-`metrics.csv` 有 865 条观测记录。算法种子、时间点和不同方法的记录来自同一批算例。每个算例只做一次人工规则和一次 Gurobi 求解。人工规则在多个时间点记录的是同一个方案。订单数按完成的集装箱和散货订单合计。每车单数、公里/单先在每次运行内算出，再取平均。金额为元，距离为公里，服务时刻和工时以小时计。
+`metrics.csv` contains 865 observations. All methods, algorithm seeds, and checkpoints refer to the same set of evaluation instances. Each instance has one Manual-EDD run and one Gurobi solve. Manual-EDD reports the same schedule at every checkpoint.
 
-### 2. 复核或重新运行参数筛选
+Order counts include completed container and bulk cargo orders. Orders per truck and kilometers per order are calculated for each run before averaging across runs. Monetary amounts are in yuan, distances in kilometers, and service times and work durations in hours.
 
-下方第一条命令回放原始调参记录，第二条从头求解。可以任选一条。
+### 2. Verify or rerun parameter selection
+
+Choose one command: the first replays the archived tuning trials, and the second reruns them from scratch.
 
 ```sh
 python -B tune.py --verify --out verified_tuning
 python -B tune.py --run --workers 4 --out rerun_tuning
 ```
 
-ISG2 与 ISG4 各取 5 个开发算例，算例种子为 1–5，算法种子为 0。每个算法的 P0–P3 使用同一批实例与公共起点，各运行 60 秒，共 120 次。每法的搜索预算为 40 分钟。单进程顺序执行的总预算为 2 小时。使用 4 个进程时按开发算例分配任务。每个算法在每个算例内按利润由高到低排名，并列取平均名次。先比较平均名次，再按平均相对损失和候选标签依次打破平局。归档结果依次选出 CE-APSO P1、ALNS-1 P1、ALNS-2 P3。
+Tuning uses five development instances from ISG2 and five from ISG4, with instance seeds 1–5 and algorithm seed 0. For each algorithm, all four settings (P0–P3) use the same instances and starting schedules. Each trial runs for 60 seconds. The 120 trials have a search budget of 40 minutes per algorithm, or two hours in total when run sequentially. With four workers, the program distributes tasks by development instance.
 
-### 3. 从筛选到正式实验
+`dispatch/design.py` defines the four settings per algorithm. The effective settings include defaults in `dispatch/ce_apso.py` and `dispatch/alns.py`. For each algorithm and instance, `tune.py` ranks the four settings by profit, highest first. Profits within 1e-7 yuan of one another receive the average of the tied ranks. The lowest average rank across instances wins. Mean relative loss and then the candidate label break ties. The archived trials selected **P1 for CE-APSO**, **P1 for ALNS-1**, and **P3 for ALNS-2**. Verification compares the recomputed choices with the supplied controls after ranking.
 
-完整求解要求已配置 Gurobi 且许可证支持所需规模。下例使用上一步重新筛选后生成的文件。想使用论文锁定的组合时，省略 `--parameters rerun_tuning/parameters.json`。默认读取根目录的 `parameters.json`。
+### 3. Run the full evaluation after tuning
+
+The full evaluation requires Gurobi and a license that supports the model sizes used in the study. The example uses the settings saved by the tuning rerun in step 2. To use the published settings instead, omit `--parameters rerun_tuning/parameters.json`. By default, `run.py` reads `parameters.json` from the project root.
 
 ```sh
 python -m pip install gurobipy==12.0.3
@@ -49,13 +53,15 @@ python -B run.py --parameters rerun_tuning/parameters.json --workers 4 --case al
 python -B reproduce.py --input full_study --out rerun_report
 ```
 
-四个规模各 5 个正式算例，算例种子为 11–15，三个搜索算法的种子为 0、1、2。每个算例和种子形成一个任务，同一任务的三种算法共用初始方案、初始构造用时和 600 秒上限。四个时间点为 10、60、300、600 秒。正式重跑会产生 180 次随机搜索、20 次 Manual-EDD 和 20 次 Gurobi 求解。Gurobi 单独串行求解，每例使用 1 个线程、种子 0，无外部起始解。ISG1 记录最终结果，仅在证优后将最优值用于相应时间点。ISG2–ISG4 从环境初始化和建模起计时，报告时限内可行解、最终上界和间隙。
+The evaluation uses five instances in each of four size groups, with instance seeds 11–15. All three search algorithms use seeds 0, 1, and 2. Each combination of an instance and an algorithm seed forms one task. Within a task, the three algorithms share the same starting schedule and initialization time. Each search has a 600-second limit that includes its share of initialization. Results are recorded at 10, 60, 300, and 600 seconds. A full rerun produces 180 stochastic searches, 20 Manual-EDD runs, and 20 Gurobi solves. The published study used four workers with one numerical thread each. The default is one worker.
 
-中断后使用相同参数、并行度和输出目录即可续跑。新试验请选用新的输出目录。程序会校验已完成的记录。搜索受运行环境、负载和求解器版本影响，重新运行可能改变名次、路线与利润。
+Gurobi solves run separately and sequentially, with one solver thread, seed 0, and no external starting solution. For ISG1, the program records the final result and reports the optimal value at a checkpoint only if Gurobi has proved optimality by then. For ISG2–ISG4, the time budget includes environment initialization and model construction. The report lists feasible solutions found within the time limit, the final upper bound, and the optimality gap.
 
-### 4. 短时测试
+To resume an interrupted study, rerun the command with the same parameters, worker count, and output directory. The program checks completed records before resuming. Use a new output directory for each new experiment. Differences in the computing environment, system load, or solver version can change rankings, routes, and profits even under the same time limit.
 
-以下命令只用于检查流程。请将测试输出与正式实验分开保存。
+### 4. Run smoke tests
+
+Use these short runs only to check the workflow. Keep their output separate from the full evaluation results.
 
 ```sh
 python -B tune.py --run --case ISG2_S1 --seconds 3 --out smoke_tuning
@@ -63,9 +69,9 @@ python -B run.py --case ISG1_S11 --seed 0 --method heuristics --seconds 5 --out 
 python -B run.py --case ISG2_S11 --method Gurobi --seconds 10 --out smoke_model
 ```
 
-## English replication guide
+## Command reference
 
-Install the dependencies from `requirements.txt` in 64-bit Python 3.11. Run commands from the extracted directory. The scripts resolve supplied inputs relative to their own location. Output directories are relative to the current working directory.
+The scripts resolve supplied inputs relative to their own location. Output directories are relative to the current working directory.
 
 | Purpose | Command |
 | --- | --- |
@@ -78,11 +84,9 @@ Install the dependencies from `requirements.txt` in 64-bit Python 3.11. Run comm
 | Rebuild Appendix D from recorded metrics alone | `python -B report.py --input archive --out report` |
 | Independently check the schedules and examples | `python -B validate.py --input archive --out validation` |
 
+## Archive and diagnostics
+
 The archive contains ten development instances, 20 evaluation instances and their shared starts. Each development case has 12 trials. Each evaluation case has nine stochastic runs, one rule-based schedule and one compact solve. The published inputs use generated orders and coordinates. The examples of company orders, the ten-day company chart, the interface and the financial estimates in the manuscript are descriptive material. This package covers the computational study and contains no private company system or customer records.
-
-**Selection.** `dispatch/design.py` defines the four settings per algorithm. The effective settings include defaults in `dispatch/ce_apso.py` and `dispatch/alns.py`. For each method and case, `tune.py` ranks the four profits in descending order with midranks for ties within 1e-7 yuan. The lowest average rank wins. Mean relative loss and then the candidate label break ties. The selected numerical settings feed directly into `run.py`. Omitting `--parameters` uses the published settings. Verification compares the recomputed choices with the supplied controls after ranking.
-
-**Execution.** Each development trial receives 60 seconds. Each evaluation search receives 600 seconds including its share of common initialization. The published study used four workers with one numerical thread each. The default is one worker. Rerun the same command to resume a matching study. Fresh comparisons need separate output directories. Install `gurobipy==12.0.3` and configure a suitable license for fresh MILP solves. Each compact solve uses a single solver thread and seed zero. The same wall-clock limit may produce different solutions on another machine.
 
 **Records.** The archive keeps assignments, checkpoint times, objective components, incumbent histories and solver diagnostics. Shared starting schedules are in `starts/` beneath the two data directories. The original search and model logic is packaged with a standalone runner. Record formats have been standardized, including a single snapshot for the small exact solves and a common Gurobi method label. The program validates the archived schedules and recomputes each metric. It writes the new analysis to `reproduced/` by default. Check `reproduced/README.txt` for statistical definitions. CSV output is UTF-8. The SVG figure can be opened in a browser.
 
