@@ -1,0 +1,68 @@
+{
+ "instance_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "scales": [
+  "ISG2",
+  "ISG4"
+ ],
+ "algorithm_seed": 0,
+ "seconds": 60,
+ "start_attempts": 4,
+ "evaluation": {
+  "scales": {
+   "ISG1": [
+    10,
+    5,
+    5,
+    5
+   ],
+   "ISG2": [
+    20,
+    10,
+    10,
+    10
+   ],
+   "ISG3": [
+    30,
+    20,
+    20,
+    10
+   ],
+   "ISG4": [
+    50,
+    30,
+    30,
+    15
+   ]
+  },
+  "instance_seeds": [
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "algorithm_seeds": [
+   0,
+   1,
+   2
+  ],
+  "start_attempts": 4,
+  "checkpoints": [
+   10,
+   60,
+   300,
+   600
+  ],
+  "compact": {
+   "time_limit_s": 600,
+   "threads": 1,
+   "solver_seed": 0
+  }
+ }
+}

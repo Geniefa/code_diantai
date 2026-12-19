@@ -1,0 +1,192 @@
+{
+ "method": "ALNS-2",
+ "label": "ALNS-2_2",
+ "instance": "legacy_ISG2_S4",
+ "instance_hash": "8080fd1c53107c638ac6bef7286a776a8c3e918713a8eeebd356c248ac8ca063",
+ "instance_seed": 4,
+ "scale": "ISG2",
+ "algorithm_seed": 0,
+ "params": {
+  "removal_low": 0.15,
+  "removal_high": 0.4,
+  "reaction": 0.15,
+  "segment_length": 80,
+  "cooling": 0.999,
+  "start_temperature_ratio": 0.02,
+  "bulk_probability": 0.5
+ },
+ "checkpoints": [
+  60
+ ],
+ "init_s": 0.1106708999723196,
+ "start_hash": "2d685ff35fb08389ed5c3dc217b93df97b57205f4d4d06e75a21f18b5ef75abe",
+ "initial_objective": 93288.96520340422,
+ "config": {
+  "iterations": 100000000,
+  "time_limit_s": 60,
+  "removal_low": 0.15,
+  "removal_high": 0.4,
+  "segment_length": 80,
+  "reaction": 0.15,
+  "cooling": 0.999,
+  "start_temperature_ratio": 0.02,
+  "variant": 2,
+  "bulk_probability": 0.5
+ },
+ "status": "ok",
+ "runtime_s": 60.018577800132334,
+ "metadata": {
+  "iterations_completed": 32904
+ },
+ "history": [
+  {
+   "time_s": 0.1106708999723196,
+   "best": 93288.96520340422
+  },
+  {
+   "time_s": 0.12487060017883778,
+   "best": 93391.53270745165
+  },
+  {
+   "time_s": 0.12650390015915036,
+   "best": 93471.63878956706
+  },
+  {
+   "time_s": 0.1275045000948012,
+   "best": 93972.47096348989
+  },
+  {
+   "time_s": 0.22492039995267987,
+   "best": 93990.86027506443
+  },
+  {
+   "time_s": 0.2698407000862062,
+   "best": 94711.30398638794
+  },
+  {
+   "time_s": 0.3683843999169767,
+   "best": 94845.75877165285
+  },
+  {
+   "time_s": 0.4544786000624299,
+   "best": 95630.2129707468
+  },
+  {
+   "time_s": 0.6727064000442624,
+   "best": 95645.76421950334
+  },
+  {
+   "time_s": 0.7196619999594986,
+   "best": 96032.20786299952
+  },
+  {
+   "time_s": 6.8639778001233935,
+   "best": 96207.48057402574
+  },
+  {
+   "time_s": 7.359841400291771,
+   "best": 96236.59775221697
+  },
+  {
+   "time_s": 7.541699300054461,
+   "best": 96251.44038391154
+  }
+ ],
+ "snapshots": [
+  {
+   "checkpoint_s": 60.0,
+   "best_at_s": 7.541699300054461,
+   "evaluation": {
+    "feasible": true,
+    "objective": 96251.44038391154,
+    "reason": "",
+    "container_revenue": 110432.0,
+    "bulk_revenue": 2569.3,
+    "fixed_cost": 10500.0,
+    "distance_cost": 6249.859616088468,
+    "distance_km": 2976.1236267087943,
+    "trucks_used": 7,
+    "bulk_served": 3
+   },
+   "solution": {
+    "routes": {
+     "V1": [
+      "I1",
+      "E6"
+     ],
+     "V2": [],
+     "V3": [],
+     "V4": [],
+     "V5": [
+      "I6",
+      "E5",
+      "I3"
+     ],
+     "V6": [],
+     "V7": [],
+     "V8": [],
+     "V9": [],
+     "V10": [
+      "E2",
+      "I4",
+      "I5"
+     ],
+     "V11": [],
+     "V12": [],
+     "V13": [],
+     "V14": [],
+     "V15": [
+      "I7",
+      "I9",
+      "I8"
+     ],
+     "V16": [],
+     "V17": [
+      "E7",
+      "E3",
+      "E8"
+     ],
+     "V18": [],
+     "V19": [
+      "E10",
+      "E1",
+      "I10"
+     ],
+     "V20": [
+      "E4",
+      "E9",
+      "I2"
+     ]
+    },
+    "bulk_of": {
+     "E1": [],
+     "E2": [],
+     "E3": [],
+     "E4": [
+      "B7"
+     ],
+     "E5": [
+      "B10"
+     ],
+     "E6": [],
+     "E7": [],
+     "E8": [],
+     "E9": [],
+     "E10": [],
+     "I1": [
+      "B6"
+     ],
+     "I2": [],
+     "I3": [],
+     "I4": [],
+     "I5": [],
+     "I6": [],
+     "I7": [],
+     "I8": [],
+     "I9": [],
+     "I10": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "method": "ALNS-2",
+ "label": "ALNS-2_3",
+ "instance": "legacy_ISG2_S5",
+ "instance_hash": "1af4e2b9d440e991231dfc698166c6ab73330b8a847484f34e35bdcb13cc5590",
+ "instance_seed": 5,
+ "scale": "ISG2",
+ "algorithm_seed": 0,
+ "params": {
+  "removal_low": 0.08,
+  "removal_high": 0.25,
+  "reaction": 0.3,
+  "segment_length": 40,
+  "cooling": 0.995,
+  "start_temperature_ratio": 0.008,
+  "bulk_probability": 0.3
+ },
+ "checkpoints": [
+  60
+ ],
+ "init_s": 0.07618500012904406,
+ "start_hash": "e4927f7ac1a38521812bdd9046320bdbd9a7a5c6192c6726a2b462c6ec22c7b4",
+ "initial_objective": 93939.95140483542,
+ "config": {
+  "iterations": 100000000,
+  "time_limit_s": 60,
+  "removal_low": 0.08,
+  "removal_high": 0.25,
+  "segment_length": 40,
+  "reaction": 0.3,
+  "cooling": 0.995,
+  "start_temperature_ratio": 0.008,
+  "variant": 2,
+  "bulk_probability": 0.3
+ },
+ "status": "ok",
+ "runtime_s": 60.01476759975776,
+ "metadata": {
+  "iterations_completed": 32927
+ },
+ "history": [
+  {
+   "time_s": 0.07618500012904406,
+   "best": 93939.95140483542
+  },
+  {
+   "time_s": 0.09038509987294674,
+   "best": 94082.89516793608
+  },
+  {
+   "time_s": 0.09162550000473857,
+   "best": 94722.31055969502
+  },
+  {
+   "time_s": 0.1888251001946628,
+   "best": 94759.77431989886
+  },
+  {
+   "time_s": 0.4891694001853466,
+   "best": 94826.85237932447
+  },
+  {
+   "time_s": 0.6612927997484803,
+   "best": 95143.90453045438
+  },
+  {
+   "time_s": 0.6622969000600278,
+   "best": 95783.31992221333
+  },
+  {
+   "time_s": 0.9010089999064803,
+   "best": 95793.955549949
+  },
+  {
+   "time_s": 0.9035255997441709,
+   "best": 96574.80861741907
+  }
+ ],
+ "snapshots": [
+  {
+   "checkpoint_s": 60.0,
+   "best_at_s": 0.9035255997441709,
+   "evaluation": {
+    "feasible": true,
+    "objective": 96574.80861741907,
+    "reason": "",
+    "container_revenue": 107616.0,
+    "bulk_revenue": 5275.3,
+    "fixed_cost": 10500.0,
+    "distance_cost": 5816.491382580935,
+    "distance_km": 2769.757801229017,
+    "trucks_used": 7,
+    "bulk_served": 5
+   },
+   "solution": {
+    "routes": {
+     "V1": [
+      "E6",
+      "I4"
+     ],
+     "V2": [],
+     "V3": [],
+     "V4": [
+      "E9",
+      "E4",
+      "E1"
+     ],
+     "V5": [
+      "E2",
+      "E3",
+      "E8"
+     ],
+     "V6": [],
+     "V7": [],
+     "V8": [],
+     "V9": [],
+     "V10": [
+      "I5",
+      "E7",
+      "I2"
+     ],
+     "V11": [
+      "I10",
+      "I7",
+      "I3"
+     ],
+     "V12": [],
+     "V13": [],
+     "V14": [],
+     "V15": [],
+     "V16": [],
+     "V17": [
+      "I9",
+      "E10",
+      "I1"
+     ],
+     "V18": [],
+     "V19": [
+      "E5",
+      "I8",
+      "I6"
+     ],
+     "V20": []
+    },
+    "bulk_of": {
+     "E1": [],
+     "E2": [],
+     "E3": [],
+     "E4": [],
+     "E5": [],
+     "E6": [
+      "B5"
+     ],
+     "E7": [
+      "B8"
+     ],
+     "E8": [],
+     "E9": [],
+     "E10": [
+      "B4"
+     ],
+     "I1": [],
+     "I2": [],
+     "I3": [],
+     "I4": [
+      "B6"
+     ],
+     "I5": [],
+     "I6": [],
+     "I7": [],
+     "I8": [
+      "B7"
+     ],
+     "I9": [],
+     "I10": []
+    }
+   }
+  }
+ ]
+}

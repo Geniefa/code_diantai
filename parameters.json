@@ -1,0 +1,120 @@
+{
+  "scales": {
+    "ISG1": [
+      10,
+      5,
+      5,
+      5
+    ],
+    "ISG2": [
+      20,
+      10,
+      10,
+      10
+    ],
+    "ISG3": [
+      30,
+      20,
+      20,
+      10
+    ],
+    "ISG4": [
+      50,
+      30,
+      30,
+      15
+    ]
+  },
+  "instance_seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "algorithm_seeds": [
+    0,
+    1,
+    2
+  ],
+  "start_attempts": 4,
+  "checkpoints": [
+    10,
+    60,
+    300,
+    600
+  ],
+  "compact": {
+    "time_limit_s": 600,
+    "threads": 1,
+    "solver_seed": 0
+  },
+  "chosen": {
+    "CE-APSO": {
+      "particles": 16,
+      "local_search_interval": 3,
+      "elite_count": 2,
+      "opportunity_weight": 0.75,
+      "mutation_rate": 0.06,
+      "stall_reinitialize": 12
+    },
+    "ALNS-1": {
+      "removal_low": 0.05,
+      "removal_high": 0.2,
+      "reaction": 0.25,
+      "segment_length": 30,
+      "cooling": 0.998,
+      "start_temperature_ratio": 0.01
+    },
+    "ALNS-2": {
+      "removal_low": 0.08,
+      "removal_high": 0.25,
+      "reaction": 0.3,
+      "segment_length": 40,
+      "cooling": 0.995,
+      "start_temperature_ratio": 0.008,
+      "bulk_probability": 0.3
+    }
+  },
+  "full": {
+    "CE-APSO": {
+      "particles": 16,
+      "iterations": 10000000,
+      "time_limit_s": 600,
+      "inertia_max": 0.9,
+      "inertia_min": 0.35,
+      "cognitive": 1.45,
+      "social": 1.85,
+      "velocity_limit": 0.2,
+      "mutation_rate": 0.06,
+      "local_search_interval": 3,
+      "stall_reinitialize": 12,
+      "opportunity_weight": 0.75,
+      "elite_count": 2
+    },
+    "ALNS-1": {
+      "iterations": 100000000,
+      "time_limit_s": 600,
+      "removal_low": 0.05,
+      "removal_high": 0.2,
+      "segment_length": 30,
+      "reaction": 0.25,
+      "cooling": 0.998,
+      "start_temperature_ratio": 0.01,
+      "variant": 1,
+      "bulk_probability": 0.35
+    },
+    "ALNS-2": {
+      "iterations": 100000000,
+      "time_limit_s": 600,
+      "removal_low": 0.08,
+      "removal_high": 0.25,
+      "segment_length": 40,
+      "reaction": 0.3,
+      "cooling": 0.995,
+      "start_temperature_ratio": 0.008,
+      "variant": 2,
+      "bulk_probability": 0.3
+    }
+  }
+}

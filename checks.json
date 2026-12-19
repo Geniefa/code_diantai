@@ -1,0 +1,367 @@
+{
+  "ISG1_S11": {
+    "input_sha256": "cea2c628594b8101c466a8eb05491df0baee1fa0ac8136ceedef671da7d70aca",
+    "starts": {
+      "0": {
+        "sha256": "514ca73ee4877f0cc61b8a07999e94ebed6be10964559da50a5427a6991b2b65",
+        "profit": 41499.56620747391
+      },
+      "1": {
+        "sha256": "d0d24ade89a135bd83e8d2f28b6623378de432b83802299b0996e9da234fe26c",
+        "profit": 40852.813710325194
+      },
+      "2": {
+        "sha256": "d0d24ade89a135bd83e8d2f28b6623378de432b83802299b0996e9da234fe26c",
+        "profit": 40852.813710325194
+      }
+    },
+    "rule_profit": 40192.59286471013,
+    "proven_optimum": 43506.07789357191
+  },
+  "ISG1_S12": {
+    "input_sha256": "2cff27d16cb8000782bdb33ba77387c102e8fd94491fd94550e83e49261bad2f",
+    "starts": {
+      "0": {
+        "sha256": "c5846861d5f99469083bbc875a22fd507e80a5eef09aca386942815cae53416c",
+        "profit": 47465.00177367923
+      },
+      "1": {
+        "sha256": "5de73370a26228550f702a0b039020050f45363f11eb4d1af1200d114f1d3854",
+        "profit": 47457.00353616346
+      },
+      "2": {
+        "sha256": "5de73370a26228550f702a0b039020050f45363f11eb4d1af1200d114f1d3854",
+        "profit": 47457.00353616346
+      }
+    },
+    "rule_profit": 45251.08203430409,
+    "proven_optimum": 49633.279643912836
+  },
+  "ISG1_S13": {
+    "input_sha256": "19a949b2f748d4e5a1085d229316349ecdcee209f01bf0d82236eea9d272bb60",
+    "starts": {
+      "0": {
+        "sha256": "04d97329ef549ab807a6ce6ae6c2af35beaa430cfc4ddacd2c6488fe7c7878f9",
+        "profit": 45293.89044547528
+      },
+      "1": {
+        "sha256": "6c2097f024b6ddda894006137e73a26efa703f7b06752fba383b6e8b05fb0535",
+        "profit": 45248.52645145044
+      },
+      "2": {
+        "sha256": "6c2097f024b6ddda894006137e73a26efa703f7b06752fba383b6e8b05fb0535",
+        "profit": 45248.52645145044
+      }
+    },
+    "rule_profit": 44002.438971971555,
+    "proven_optimum": 47526.536530568854
+  },
+  "ISG1_S14": {
+    "input_sha256": "89125952652039c1f1ae1600d255d36a3097e3c67022f48458bc628cf3b84383",
+    "starts": {
+      "0": {
+        "sha256": "284176d6b597269ee4f576444c78babc453a5e8567964fb670a0603d413cfd9b",
+        "profit": 41568.50092630398
+      },
+      "1": {
+        "sha256": "284176d6b597269ee4f576444c78babc453a5e8567964fb670a0603d413cfd9b",
+        "profit": 41568.50092630398
+      },
+      "2": {
+        "sha256": "12079717ed937099ef06e3dc9e9fc392e1689533e17cdc07f21cd8d03daf5403",
+        "profit": 44063.831146624914
+      }
+    },
+    "rule_profit": 40073.4433600953,
+    "proven_optimum": 45567.04632261369
+  },
+  "ISG1_S15": {
+    "input_sha256": "0b73c418a183e7b0eb0125b922de71051bdee1f62f6474d8f3fee9a1445f4810",
+    "starts": {
+      "0": {
+        "sha256": "9e98319f8aef175f0633fd5fd21096d7a77a80f7db4377a5b3073fc93cfd6f3b",
+        "profit": 42789.23844690058
+      },
+      "1": {
+        "sha256": "9e98319f8aef175f0633fd5fd21096d7a77a80f7db4377a5b3073fc93cfd6f3b",
+        "profit": 42789.23844690058
+      },
+      "2": {
+        "sha256": "9e98319f8aef175f0633fd5fd21096d7a77a80f7db4377a5b3073fc93cfd6f3b",
+        "profit": 42789.23844690058
+      }
+    },
+    "rule_profit": 42706.794952967044,
+    "proven_optimum": 46527.97858712382
+  },
+  "ISG2_S11": {
+    "input_sha256": "a8fd3d5096d35cddd5b8970c0b029a7cc1bc916caee8320a51d636888de9edc8",
+    "starts": {
+      "0": {
+        "sha256": "08e0e60ac95ba90207ab1047cbe36913fb6aa611b6c81847e182e8c651fddc21",
+        "profit": 88414.2974801352
+      },
+      "1": {
+        "sha256": "08e0e60ac95ba90207ab1047cbe36913fb6aa611b6c81847e182e8c651fddc21",
+        "profit": 88414.2974801352
+      },
+      "2": {
+        "sha256": "08e0e60ac95ba90207ab1047cbe36913fb6aa611b6c81847e182e8c651fddc21",
+        "profit": 88414.2974801352
+      }
+    },
+    "rule_profit": 83918.84081783863
+  },
+  "ISG2_S12": {
+    "input_sha256": "2774e63e3878ec56647d7c8e3b9c31109fd0e353ac0ac3e350e2545c4c967a1b",
+    "starts": {
+      "0": {
+        "sha256": "37766b383ac20d62f82563d3200196392ee58cbad4da5016260ba988f3c3f8de",
+        "profit": 95054.10530228958
+      },
+      "1": {
+        "sha256": "122e7a7115bb72d63ac9e847cd7f9dabf1278ffa14fb2dba65d3bc4364459bb2",
+        "profit": 95746.80594666691
+      },
+      "2": {
+        "sha256": "14487854f558ac8664bd9250898255096b9f2d585752b55eb5e3e1fba72f57e4",
+        "profit": 95230.66298683078
+      }
+    },
+    "rule_profit": 94084.98213446986
+  },
+  "ISG2_S13": {
+    "input_sha256": "1046b1227b0537a554a0680ebf28f17202839f58216e46a73a885daa508ec73a",
+    "starts": {
+      "0": {
+        "sha256": "6899a57aa639708aa124a55fd918e4c2dc662fbdf3a3c3acfbbb8a9939bf381c",
+        "profit": 96950.49961986576
+      },
+      "1": {
+        "sha256": "46b40593de1be27c6221d61c89552848af707e445c8de564e4f4a6d753b2c486",
+        "profit": 93148.6058245677
+      },
+      "2": {
+        "sha256": "7c5cdbdf340d64febf3a91c32c2f9da8be7fd98b623c1df5a5df634da1b1b5c8",
+        "profit": 94606.4850509538
+      }
+    },
+    "rule_profit": 95141.43200746982
+  },
+  "ISG2_S14": {
+    "input_sha256": "98bda918807783b5012e957ac170ea48808cfa6dbcb80c0f62b541b0c7557239",
+    "starts": {
+      "0": {
+        "sha256": "6c9a7c39b67553d1295d73023e52ea1a2e063d87ef860749735b48f6c8208c2c",
+        "profit": 83553.63443378171
+      },
+      "1": {
+        "sha256": "50c79ea35b50b5687ef5d916f4d8b1aaa04448c20cfcc46d2bc20373ef401020",
+        "profit": 84682.26176794636
+      },
+      "2": {
+        "sha256": "e6607a8597743f06569ddb59c22599b553c770c444d3b78261554de0a01eff51",
+        "profit": 84542.85528127842
+      }
+    },
+    "rule_profit": 84748.65264233241
+  },
+  "ISG2_S15": {
+    "input_sha256": "be5b3183d6e68b68cafbc350a75f8a1a790199a65f374f48be86fdfbf7a7d874",
+    "starts": {
+      "0": {
+        "sha256": "adf20372ce96ed04c4da6343c2cce43a9c9453ea14c6ae216e032cd118f2dd48",
+        "profit": 95665.14925679985
+      },
+      "1": {
+        "sha256": "adf20372ce96ed04c4da6343c2cce43a9c9453ea14c6ae216e032cd118f2dd48",
+        "profit": 95665.14925679985
+      },
+      "2": {
+        "sha256": "adf20372ce96ed04c4da6343c2cce43a9c9453ea14c6ae216e032cd118f2dd48",
+        "profit": 95665.14925679985
+      }
+    },
+    "rule_profit": 95160.6343836807
+  },
+  "ISG3_S11": {
+    "input_sha256": "a53e4d6353170d6ba21e582efd7a5de760e7b36b915d836c3dfda842b97c3660",
+    "starts": {
+      "0": {
+        "sha256": "091b7f84cb327c32e843c3e663557dfbbe1a7878a29360242e5934d4108a2159",
+        "profit": 184582.62249054448
+      },
+      "1": {
+        "sha256": "b6a7b434223456d43bfa99c9c6b0ef8533f9edae50b3db31c8845ac5bf1929fa",
+        "profit": 184237.84657338267
+      },
+      "2": {
+        "sha256": "b6a7b434223456d43bfa99c9c6b0ef8533f9edae50b3db31c8845ac5bf1929fa",
+        "profit": 184237.84657338267
+      }
+    },
+    "rule_profit": 182795.0132023407
+  },
+  "ISG3_S12": {
+    "input_sha256": "9416a6a320698a8dcfad5f484be1ee4d4bce5df17a2f76f3d27d45ade8122a08",
+    "starts": {
+      "0": {
+        "sha256": "32aeac629963a13913c4b4fb140b94afb4ed06a39ff353008b0472b6fc9750d0",
+        "profit": 193579.31312216006
+      },
+      "1": {
+        "sha256": "32aeac629963a13913c4b4fb140b94afb4ed06a39ff353008b0472b6fc9750d0",
+        "profit": 193579.31312216006
+      },
+      "2": {
+        "sha256": "32aeac629963a13913c4b4fb140b94afb4ed06a39ff353008b0472b6fc9750d0",
+        "profit": 193579.31312216006
+      }
+    },
+    "rule_profit": 192262.44692861798
+  },
+  "ISG3_S13": {
+    "input_sha256": "fe0e74a84702d9e52d7dc09d7928788dd20df6dab217214e0ed2ae499ea6228c",
+    "starts": {
+      "0": {
+        "sha256": "f2ca6b759f131f586ddd88a240202f26d25e1fec0459820433cca2d22d14bac6",
+        "profit": 171300.9552992918
+      },
+      "1": {
+        "sha256": "6e6b2adeb099115341779b7badac8d98c1f9a60f423310cb34f7fb158eb1d492",
+        "profit": 172284.72067929755
+      },
+      "2": {
+        "sha256": "f2ca6b759f131f586ddd88a240202f26d25e1fec0459820433cca2d22d14bac6",
+        "profit": 171300.9552992918
+      }
+    },
+    "rule_profit": 167815.50729766866
+  },
+  "ISG3_S14": {
+    "input_sha256": "bea76aa87199840c710c2bda4346a3dce8256e58fd1e35c63e3f6bd5164a40b6",
+    "starts": {
+      "0": {
+        "sha256": "c785d53d978c05351fda8f35c3ac0b7736c93a341057e7f816e2596aade4cd0c",
+        "profit": 181189.09547285427
+      },
+      "1": {
+        "sha256": "c785d53d978c05351fda8f35c3ac0b7736c93a341057e7f816e2596aade4cd0c",
+        "profit": 181189.09547285427
+      },
+      "2": {
+        "sha256": "c785d53d978c05351fda8f35c3ac0b7736c93a341057e7f816e2596aade4cd0c",
+        "profit": 181189.09547285427
+      }
+    },
+    "rule_profit": 178470.00833563064
+  },
+  "ISG3_S15": {
+    "input_sha256": "41973b1788d385614b0301e6bf6a1c81d2fa8fa62eb496305d54ceb494c25842",
+    "starts": {
+      "0": {
+        "sha256": "e445ef15787aff8112cc9e67b39ff06d672688360131d304d4a904ae9ed561a3",
+        "profit": 192893.68521998072
+      },
+      "1": {
+        "sha256": "e445ef15787aff8112cc9e67b39ff06d672688360131d304d4a904ae9ed561a3",
+        "profit": 192893.68521998072
+      },
+      "2": {
+        "sha256": "e445ef15787aff8112cc9e67b39ff06d672688360131d304d4a904ae9ed561a3",
+        "profit": 192893.68521998072
+      }
+    },
+    "rule_profit": 189795.1351794498
+  },
+  "ISG4_S11": {
+    "input_sha256": "a5ff6886952f64d2dfe25697b04c52e9b5eddac5afa8e2bc3123ca93583aaabc",
+    "starts": {
+      "0": {
+        "sha256": "8549307c62cf4d2666e58204390831c713f50f50497ae1fc42f81f18641b267a",
+        "profit": 278018.9595252553
+      },
+      "1": {
+        "sha256": "fb7c4c9a3b626623503be13548f0612661033eefd5c2f90e515b609dabb73c0f",
+        "profit": 277631.07185472175
+      },
+      "2": {
+        "sha256": "fb7c4c9a3b626623503be13548f0612661033eefd5c2f90e515b609dabb73c0f",
+        "profit": 277631.07185472175
+      }
+    },
+    "rule_profit": 277246.61851092486
+  },
+  "ISG4_S12": {
+    "input_sha256": "3637f9f6373771f68f1901c29163b196bcf4f30abef3f7699a5b9f0f0be61bde",
+    "starts": {
+      "0": {
+        "sha256": "2386e1a691051422846cc056d1d3a740d75f8c49eb146ac3203e7cc3cef69ed3",
+        "profit": 272897.4414083681
+      },
+      "1": {
+        "sha256": "2386e1a691051422846cc056d1d3a740d75f8c49eb146ac3203e7cc3cef69ed3",
+        "profit": 272897.4414083681
+      },
+      "2": {
+        "sha256": "32be94cb73f6028eda2c380e21b74e803fa362a20f7eecb61e6b3635047990b5",
+        "profit": 274159.2080839805
+      }
+    },
+    "rule_profit": 272971.2449768756
+  },
+  "ISG4_S13": {
+    "input_sha256": "9a447080163ca553f2fc9c46b495b6b50b4eb68c042c0eee9ea906b04f376179",
+    "starts": {
+      "0": {
+        "sha256": "73557cdc13d77beddf918d762cd29131ffcff51a3e799002393ae801cca3e703",
+        "profit": 282742.96361407527
+      },
+      "1": {
+        "sha256": "73557cdc13d77beddf918d762cd29131ffcff51a3e799002393ae801cca3e703",
+        "profit": 282742.96361407527
+      },
+      "2": {
+        "sha256": "73557cdc13d77beddf918d762cd29131ffcff51a3e799002393ae801cca3e703",
+        "profit": 282742.96361407527
+      }
+    },
+    "rule_profit": 277933.76564823324
+  },
+  "ISG4_S14": {
+    "input_sha256": "470fa42515684a93bc964d1a6f4e2216aa8efe2f0dd4618e44a788602de011c4",
+    "starts": {
+      "0": {
+        "sha256": "1d96aba2a08bbee5e32cca1418f34e0c805cd103d97491b2078ea3e34e5a0e1c",
+        "profit": 290995.3319746991
+      },
+      "1": {
+        "sha256": "1d96aba2a08bbee5e32cca1418f34e0c805cd103d97491b2078ea3e34e5a0e1c",
+        "profit": 290995.3319746991
+      },
+      "2": {
+        "sha256": "1d96aba2a08bbee5e32cca1418f34e0c805cd103d97491b2078ea3e34e5a0e1c",
+        "profit": 290995.3319746991
+      }
+    },
+    "rule_profit": 286416.0309669576
+  },
+  "ISG4_S15": {
+    "input_sha256": "256c67b4509d4415ea2d0451cf8c6a5053c5539b7eabb97841752abd23be7ebe",
+    "starts": {
+      "0": {
+        "sha256": "401030b48e13470f21f1d9afc4e889690697b187335a6f90e06c24add6db962d",
+        "profit": 284741.1925834045
+      },
+      "1": {
+        "sha256": "9119f67afd2f1e5087929d858f54760e314b36043402d61633ebccdb7f70591a",
+        "profit": 284809.5476700453
+      },
+      "2": {
+        "sha256": "401030b48e13470f21f1d9afc4e889690697b187335a6f90e06c24add6db962d",
+        "profit": 284741.1925834045
+      }
+    },
+    "rule_profit": 282029.7590218663
+  }
+}

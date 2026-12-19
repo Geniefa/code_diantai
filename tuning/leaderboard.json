@@ -1,0 +1,172 @@
+{
+ "CE-APSO": [
+  {
+   "method": "CE-APSO",
+   "label": "CE-APSO_1",
+   "params": {
+    "particles": 16,
+    "local_search_interval": 3,
+    "elite_count": 2,
+    "opportunity_weight": 0.75,
+    "mutation_rate": 0.06,
+    "stall_reinitialize": 12
+   },
+   "runs": 10,
+   "mean_rank": 2.0,
+   "relative_loss": 0.0015194659610185922
+  },
+  {
+   "method": "CE-APSO",
+   "label": "CE-APSO_0",
+   "params": {},
+   "runs": 10,
+   "mean_rank": 2.3,
+   "relative_loss": 0.0037636820633462375
+  },
+  {
+   "method": "CE-APSO",
+   "label": "CE-APSO_3",
+   "params": {
+    "particles": 32,
+    "local_search_interval": 4,
+    "elite_count": 1,
+    "opportunity_weight": 1.0,
+    "mutation_rate": 0.08,
+    "stall_reinitialize": 15,
+    "cognitive": 1.65,
+    "social": 1.65
+   },
+   "runs": 10,
+   "mean_rank": 2.6,
+   "relative_loss": 0.004539886470248633
+  },
+  {
+   "method": "CE-APSO",
+   "label": "CE-APSO_2",
+   "params": {
+    "particles": 24,
+    "local_search_interval": 5,
+    "elite_count": 3,
+    "opportunity_weight": 0.35,
+    "mutation_rate": 0.035,
+    "stall_reinitialize": 18
+   },
+   "runs": 10,
+   "mean_rank": 3.1,
+   "relative_loss": 0.006409639330067959
+  }
+ ],
+ "ALNS-1": [
+  {
+   "method": "ALNS-1",
+   "label": "ALNS-1_1",
+   "params": {
+    "removal_low": 0.05,
+    "removal_high": 0.2,
+    "reaction": 0.25,
+    "segment_length": 30,
+    "cooling": 0.998,
+    "start_temperature_ratio": 0.01
+   },
+   "runs": 10,
+   "mean_rank": 2.25,
+   "relative_loss": 0.0028188551787726077
+  },
+  {
+   "method": "ALNS-1",
+   "label": "ALNS-1_3",
+   "params": {
+    "removal_low": 0.08,
+    "removal_high": 0.25,
+    "reaction": 0.3,
+    "segment_length": 40,
+    "cooling": 0.995,
+    "start_temperature_ratio": 0.008
+   },
+   "runs": 10,
+   "mean_rank": 2.35,
+   "relative_loss": 0.002436445865692366
+  },
+  {
+   "method": "ALNS-1",
+   "label": "ALNS-1_0",
+   "params": {},
+   "runs": 10,
+   "mean_rank": 2.4,
+   "relative_loss": 0.0022819838242727503
+  },
+  {
+   "method": "ALNS-1",
+   "label": "ALNS-1_2",
+   "params": {
+    "removal_low": 0.15,
+    "removal_high": 0.4,
+    "reaction": 0.15,
+    "segment_length": 80,
+    "cooling": 0.999,
+    "start_temperature_ratio": 0.02
+   },
+   "runs": 10,
+   "mean_rank": 3.0,
+   "relative_loss": 0.004955703667374174
+  }
+ ],
+ "ALNS-2": [
+  {
+   "method": "ALNS-2",
+   "label": "ALNS-2_3",
+   "params": {
+    "removal_low": 0.08,
+    "removal_high": 0.25,
+    "reaction": 0.3,
+    "segment_length": 40,
+    "cooling": 0.995,
+    "start_temperature_ratio": 0.008,
+    "bulk_probability": 0.3
+   },
+   "runs": 10,
+   "mean_rank": 2.1,
+   "relative_loss": 0.0008410533528104659
+  },
+  {
+   "method": "ALNS-2",
+   "label": "ALNS-2_0",
+   "params": {},
+   "runs": 10,
+   "mean_rank": 2.2,
+   "relative_loss": 0.001756408088932297
+  },
+  {
+   "method": "ALNS-2",
+   "label": "ALNS-2_2",
+   "params": {
+    "removal_low": 0.15,
+    "removal_high": 0.4,
+    "reaction": 0.15,
+    "segment_length": 80,
+    "cooling": 0.999,
+    "start_temperature_ratio": 0.02,
+    "bulk_probability": 0.5
+   },
+   "runs": 10,
+   "mean_rank": 2.65,
+   "relative_loss": 0.004319265568127228
+  },
+  {
+   "method": "ALNS-2",
+   "label": "ALNS-2_1",
+   "params": {
+    "removal_low": 0.05,
+    "removal_high": 0.2,
+    "reaction": 0.25,
+    "segment_length": 30,
+    "cooling": 0.998,
+    "start_temperature_ratio": 0.01,
+    "bulk_probability": 0.2
+   },
+   "runs": 10,
+   "mean_rank": 3.05,
+   "relative_loss": 0.004439800943844718
+  }
+ ]
+}

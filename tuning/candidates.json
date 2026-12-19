@@ -1,0 +1,136 @@
+{
+ "CE-APSO": [
+  {
+   "method": "CE-APSO",
+   "label": "CE-APSO_0",
+   "params": {}
+  },
+  {
+   "method": "CE-APSO",
+   "label": "CE-APSO_1",
+   "params": {
+    "particles": 16,
+    "local_search_interval": 3,
+    "elite_count": 2,
+    "opportunity_weight": 0.75,
+    "mutation_rate": 0.06,
+    "stall_reinitialize": 12
+   }
+  },
+  {
+   "method": "CE-APSO",
+   "label": "CE-APSO_2",
+   "params": {
+    "particles": 24,
+    "local_search_interval": 5,
+    "elite_count": 3,
+    "opportunity_weight": 0.35,
+    "mutation_rate": 0.035,
+    "stall_reinitialize": 18
+   }
+  },
+  {
+   "method": "CE-APSO",
+   "label": "CE-APSO_3",
+   "params": {
+    "particles": 32,
+    "local_search_interval": 4,
+    "elite_count": 1,
+    "opportunity_weight": 1.0,
+    "mutation_rate": 0.08,
+    "stall_reinitialize": 15,
+    "cognitive": 1.65,
+    "social": 1.65
+   }
+  }
+ ],
+ "ALNS-1": [
+  {
+   "method": "ALNS-1",
+   "label": "ALNS-1_0",
+   "params": {}
+  },
+  {
+   "method": "ALNS-1",
+   "label": "ALNS-1_1",
+   "params": {
+    "removal_low": 0.05,
+    "removal_high": 0.2,
+    "reaction": 0.25,
+    "segment_length": 30,
+    "cooling": 0.998,
+    "start_temperature_ratio": 0.01
+   }
+  },
+  {
+   "method": "ALNS-1",
+   "label": "ALNS-1_2",
+   "params": {
+    "removal_low": 0.15,
+    "removal_high": 0.4,
+    "reaction": 0.15,
+    "segment_length": 80,
+    "cooling": 0.999,
+    "start_temperature_ratio": 0.02
+   }
+  },
+  {
+   "method": "ALNS-1",
+   "label": "ALNS-1_3",
+   "params": {
+    "removal_low": 0.08,
+    "removal_high": 0.25,
+    "reaction": 0.3,
+    "segment_length": 40,
+    "cooling": 0.995,
+    "start_temperature_ratio": 0.008
+   }
+  }
+ ],
+ "ALNS-2": [
+  {
+   "method": "ALNS-2",
+   "label": "ALNS-2_0",
+   "params": {}
+  },
+  {
+   "method": "ALNS-2",
+   "label": "ALNS-2_1",
+   "params": {
+    "removal_low": 0.05,
+    "removal_high": 0.2,
+    "reaction": 0.25,
+    "segment_length": 30,
+    "cooling": 0.998,
+    "start_temperature_ratio": 0.01,
+    "bulk_probability": 0.2
+   }
+  },
+  {
+   "method": "ALNS-2",
+   "label": "ALNS-2_2",
+   "params": {
+    "removal_low": 0.15,
+    "removal_high": 0.4,
+    "reaction": 0.15,
+    "segment_length": 80,
+    "cooling": 0.999,
+    "start_temperature_ratio": 0.02,
+    "bulk_probability": 0.5
+   }
+  },
+  {
+   "method": "ALNS-2",
+   "label": "ALNS-2_3",
+   "params": {
+    "removal_low": 0.08,
+    "removal_high": 0.25,
+    "reaction": 0.3,
+    "segment_length": 40,
+    "cooling": 0.995,
+    "start_temperature_ratio": 0.008,
+    "bulk_probability": 0.3
+   }
+  }
+ ]
+}
